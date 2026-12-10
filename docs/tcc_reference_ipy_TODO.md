@@ -52,6 +52,20 @@ Every idea on this list is checked against these, starting at planning:
   communities and organisations, and research groups with long-term plots or stations in the taiga–tundra
   ecotone. Agree on data terms (ownership, access, CARE principles) before any community observations are
   collected.
+- [ ] **Where are the sites associated with the stories of change?** Find the places named in documented
+  stories of environmental change, and compare them with the review sites.
+  - For each story: location (coordinates or the place named), what change is described (trees, shrubs, fire,
+    thaw, snow), the period it covers, and who holds and governs the story.
+  - Overlay them on the review sites; list stories with no review site nearby as candidate new sites (feeds
+    the "Indigenous or research-relevant sites" item).
+  - Only map locations that the knowledge holders agree to share, and at the precision they agree to (see
+    the baseline above).
+  - Leads to check (not yet confirmed as the source meant):
+    - NSIDC, *What Once Was Snow: Stories of Arctic Change, Adaptation, and Resilience* (2025).
+    - Travers-Smith et al. 2026: forest and shrub expansion along four treeline transects in the Northwest
+      Territories, using historic and modern imagery.
+    - Community-based mapping such as the Gwich'in mapping project (NWT CIMP 110), and community booklets from
+      NASA ABoVE (e.g. Sahtu).
 - [ ] **Historical declassified imagery at every review site**, so detailed tree-cover change can be
   documented the same way across the whole circumpolar region.
   - Why: each review site then has a 1960s–80s view (CORONA, HEXAGON) next to the recent summer and snow-on
