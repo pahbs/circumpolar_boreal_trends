@@ -81,6 +81,22 @@ Every idea on this list is checked against these, starting at planning:
   - The declassified images are public domain, so chips and results can be committed and shared, unlike the
     commercial chips.
 
+- [ ] **Think about how to incorporate real-time prediction capabilities.** Open questions to settle first:
+  - What is predicted, and when?
+    - Now-casting: tree cover / height at the review sites refreshed as new imagery arrives (HLS,
+      Sentinel-2, commercial VHR, ICESat-2 passes).
+    - Change alerts: fire, cutting, thaw, or loss of trees flagged soon after they happen.
+    - Short-term forecasts: e.g. recovery after fire, or where the ecotone is likely to change next.
+  - How the reference data feed it: review chips as training and test data; new predictions that disagree with
+    the reference, or with the last prediction, go to the review queue (reviewers check the cases the model is
+    least sure of).
+  - Where it runs: MAAP / DPS jobs triggered by new acquisitions, and the existing review maps (TiTiler mosaics)
+    to show the results.
+  - Who it serves: researchers, and communities at the review sites, who could get timely, local information
+    and send observations back (on the terms in the baseline above).
+  - What IPY-5 adds: during 2032–33 the same predictions could run across the whole circumpolar network of
+    sites, checked against coordinated field and airborne campaigns.
+
 ## Ideas from the IPY-5 discussion (not yet agreed)
 
 - A shared tree / canopy-cover definition and review protocol that other groups could adopt, so a circumpolar
