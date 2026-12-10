@@ -97,6 +97,21 @@ Every idea on this list is checked against these, starting at planning:
   - What IPY-5 adds: during 2032–33 the same predictions could run across the whole circumpolar network of
     sites, checked against coordinated field and airborne campaigns.
 
+- [ ] **Write to Congress asking for dedicated IPY-5 funds for NASA, NOAA and NSF.**
+  - Who to write to: your own Senators and Representative, and the House and Senate Appropriations
+    subcommittees on Commerce, Justice, Science (CJS), which fund all three agencies.
+  - What to ask for: money set aside for IPY-5 in each agency, starting with the ramp-up years before 2032,
+    because coordinated campaigns, satellite validation and partnerships take years to set up.
+  - What to point to: the National Academies workshop proceedings on U.S. engagement in IPY-5 (2026), the
+    IARPC Arctic Research Plan 2027–2031 (due early 2027), the international Coordination Office opening in
+    Tromsø in 2027, and what other countries are already committing.
+  - Give concrete examples of what the money would buy: a circumpolar ecotone baseline, validation of
+    satellite products in the high north, and partnerships with communities on their terms.
+  - Consider joining or coordinating with organised efforts (e.g. AGU, ARCUS, US-SCAR advocacy) so the letter
+    is one of many saying the same thing.
+  - If you would be writing in any official or work capacity, check your employer's rules on contacting
+    Congress first; writing as a private citizen on your own time is the simpler route.
+
 ## Ideas from the IPY-5 discussion (not yet agreed)
 
 - A shared tree / canopy-cover definition and review protocol that other groups could adopt, so a circumpolar
