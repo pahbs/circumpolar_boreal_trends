@@ -26,11 +26,23 @@ needs partners in at least three countries.
   communities and organisations, and research groups with long-term plots or stations in the taiga–tundra
   ecotone. Agree on data terms (ownership, access, CARE principles) before any community observations are
   collected.
+- [ ] **Historical declassified imagery at every review site**, so detailed tree-cover change can be
+  documented the same way across the whole circumpolar region.
+  - Why: each review site then has a 1960s–80s view (CORONA, HEXAGON) next to the recent summer and snow-on
+    VHR chips. Reviewing them against the same protocol gives site-level change over about 60 years that can
+    be compared between regions, not separate one-off case studies.
+  - Extend the declass search (`historical/declass_search.ipynb`, now Taymyr only) to all review sites; record
+    for each site which collections, years and stereo pairs exist.
+  - Order scanning for frames USGS has not yet scanned.
+  - Orthorectify frames and cut chips on the same extent and grid as the recent chips (`chips/<set>/`); make
+    DSMs from stereo pairs where the ecotone trees are sparse enough to show.
+  - Review the historical chips with the same tree / canopy-cover definitions as the recent ones, and record
+    change per site (trees gained, lost, denser, taller).
+  - The declassified images are public domain, so chips and results can be committed and shared, unlike the
+    commercial chips.
 
 ## Ideas from the IPY-5 discussion (not yet agreed)
 
-- Historical imagery (`historical/`): CORONA/HEXAGON (1960–84) chips and DSMs at the same review sites, for a
-  roughly 60-year look back.
 - A shared tree / canopy-cover definition and review protocol that other groups could adopt, so a circumpolar
   2032–33 baseline is consistent.
 - Ways for early-career researchers to take part: each could lead a region's reference set.
