@@ -7,7 +7,33 @@ are never committed there.
 Context: IPY-5's first call for international contributions closes **28 Feb 2027, 23:59 GMT**. A contribution
 needs partners in at least three countries.
 
+## Baseline for IPY ideas: Inuit research strategy
+
+Every idea on this list is checked against these, starting at planning:
+
+- **National Inuit Strategy on Research (NISR)**, Inuit Tapiriit Kanatami (ITK), 2018, with its implementation
+  plan. Five priority areas:
+  1. advance Inuit governance in research;
+  2. enhance the ethical conduct of research;
+  3. align funding with Inuit research priorities;
+  4. ensure Inuit access, ownership and control over data and information;
+  5. build capacity in Inuit Nunangat research.
+- **Circumpolar Inuit Protocols for Equitable and Ethical Engagement**, Inuit Circumpolar Council (ICC), 2022.
+  The circumpolar counterpart: ICC describes them as the terms on which Inuit expect to be engaged in all work
+  affecting their homelands (Alaska, Canada, Greenland, Chukotka).
+
 ## To do
+
+- [ ] **Adopt the Inuit research strategy as the baseline for IPY ideas.**
+  - Read the NISR, its implementation plan and the ICC protocols in full; write down what each one means for
+    this work: who sets priorities, who governs the data, who is funded, what is shared back, and in what form.
+  - For each item on this list, note how it meets the five NISR priority areas, or where it falls short.
+  - Find out which review sites are in Inuit Nunangat or other Inuit homelands. The ecotone there is mainly in
+    Nunavik, Nunatsiavut, the Inuvialuit Settlement Region and northwest Alaska.
+  - Many review sites lie in the homelands of other peoples, such as Gwich'in, Dene, Sámi and Indigenous
+    peoples of Siberia. Find the equivalent research frameworks for those regions; the Inuit strategy is the
+    starting model, not a substitute for them.
+  - Fold the results into the "Indigenous or research-relevant sites" item below and into any concept note.
 
 - [ ] **Snow-on reference chips (March–April, commercial VHR)** to match the summer chips we already have at
   the review sites.
